@@ -51,6 +51,30 @@ header h1{
     margin-block-end: 0px;
 }
 
+.absolute-header-wrapper{
+    display: inline-block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 16px;
+    z-index: 9999;
+}
+
+.absolute-header-wrapper .button-circle{
+    background-color: #00000077;
+    color: #ffffff;
+}
+
+.absolute-header-wrapper .button-circle:hover{
+    background-color: #ffffff44;
+    color: #ffffff;
+}
+
+.absolute-header-wrapper .button-circle:active{
+    background-color: #ffffff;
+    color: #000000;
+}
+
 .header-left, .text-with-icon{
     display: flex;
     align-items: center;
@@ -193,7 +217,7 @@ a.button-icon{
 
 a.button-circle:hover{
     /* border: 3px solid black; */
-    background-color: #333;
+    background-color: #ffffff44;
     color: white;
 }
 

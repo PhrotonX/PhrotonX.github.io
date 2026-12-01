@@ -19,6 +19,7 @@
                     "alt": "Certificate"
                 }
             ],
+            "galleryIsGrid": false,
             "description": [
                 "From TESDA Online Program",
                 "Learned to develop Android Apps with Java."
