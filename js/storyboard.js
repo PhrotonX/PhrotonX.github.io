@@ -114,13 +114,16 @@ function renderStoryboardGallery(item) {
     document.getElementById("gallery-indicators").replaceChildren();
     const images = item.images || [];
     const isGrid = item.galleryIsGrid !== false;
+    gallery.querySelector(".gallery-heading > span:first-child").textContent =
+        isGrid ? "Gallery" : "GALLERY";
 
     imageContainer.replaceChildren();
     imageContainer.classList.toggle("is-grid", isGrid);
     gallery.classList.toggle("is-grid", isGrid);
     controls.hidden = isGrid;
-    document.getElementById("gallery-count").textContent =
-        `${images.length} IMAGE${images.length === 1 ? "" : "S"}`;
+    document.getElementById("gallery-count").textContent = isGrid
+        ? ""
+        : `${images.length} IMAGE${images.length === 1 ? "" : "S"}`;
 
     if (isGrid) {
         images.forEach((image, index) => {
@@ -143,8 +146,8 @@ function renderStoryboardGallery(item) {
             const title = document.createElement("span");
             title.className = "title";
             title.textContent = image.alt || `${item.title} image ${index + 1}`;
-            info.appendChild(title);
-            tile.appendChild(info);
+            // info.appendChild(title);
+            // tile.appendChild(info);
             tile.addEventListener("click", () => modal.open(image));
             imageContainer.appendChild(tile);
         });
@@ -215,15 +218,16 @@ function updateStoryboardGalleryGrid() {
     const tileHeight = unit * 2 + 4;
     const gap = parseFloat(getComputedStyle(grid).rowGap) || 4;
     const columnGap = parseFloat(getComputedStyle(grid).columnGap) || 0;
-    const headingHeight = gallery.querySelector(".gallery-heading").getBoundingClientRect().height;
-    const availableHeight = Math.max(1, gallery.clientHeight - headingHeight);
+    const heading = gallery.querySelector(".gallery-heading");
+    const headingHeight = heading.getBoundingClientRect().height;
+    const headingMargin = parseFloat(getComputedStyle(heading).marginBottom) || 0;
+    const availableHeight = Math.max(1, gallery.clientHeight - headingHeight - headingMargin);
     const rows = Math.max(1, Math.floor((availableHeight + gap) / (tileHeight + gap)));
     const tileCount = grid.querySelectorAll(".gallery-grid-tile").length;
     const columns = Math.max(1, Math.ceil(tileCount / rows));
     const tileWidth = unit * 4 + 12;
-    const minWidth = Math.min(820, window.innerWidth * 0.82);
     const matrixWidth = columns * tileWidth + (columns - 1) * columnGap;
-    const galleryWidth = Math.max(minWidth, matrixWidth);
+    const galleryWidth = Math.max(tileWidth, matrixWidth);
 
     grid.style.setProperty("--gallery-tile-height", `${tileHeight}px`);
     grid.style.setProperty("--gallery-row-count", rows);

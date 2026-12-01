@@ -133,11 +133,34 @@
 .storyboard-gallery.is-grid {
     flex: 0 0 auto;
     width: max-content;
-    min-width: min(820px, 82vw);
+    min-width: 0;
     max-width: none;
+    border-top: 0;
+    background: transparent;
+    overflow: visible;
+}
+
+.storyboard-gallery.is-grid .gallery-heading {
+    display: block;
+    flex: 0 0 auto;
+    width: calc(var(--app-unit) * 4 + var(--app-grid-gap) * 3);
+    height: 28px;
+    margin: 0 0 14px;
+    padding: 0;
+    color: #ddd;
+    background: transparent;
+    font-size: 21px;
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: 0;
+    text-transform: none;
 }
 
 .storyboard-gallery.is-grid .gallery-controls {
+    display: none;
+}
+
+.storyboard-gallery.is-grid .gallery-heading > span:last-child {
     display: none;
 }
 
@@ -148,7 +171,7 @@
     grid-auto-columns: calc(var(--app-unit) * 4 + var(--app-grid-gap) * 3);
     gap: var(--app-grid-gap) var(--app-gap);
     width: max-content;
-    min-width: min(820px, 82vw);
+    min-width: 0;
     flex: 1 1 auto;
     overflow: hidden;
     align-content: start;
@@ -178,14 +201,15 @@
     background: #333;
 }
 
-.gallery-grid-tile .tile-thumbnail {
+#gallery-carousel.is-grid .tile-thumbnail {
     position: absolute;
     inset: 0;
     display: block;
     width: 100%;
+    min-width: 0;
     height: 100%;
     min-height: 0;
-    object-fit: cover;
+    object-fit: contain;
     background: #172f3b;
 }
 
@@ -211,8 +235,8 @@
     font-weight: 400;
 }
 
-.gallery-grid-tile:hover {
-    filter: brightness(1.08);
+.gallery-grid-tile:hover, .gallery-grid-tile img:hover {
+    outline: 2px solid #ffffff77;
 }
 
 .gallery-grid-tile:active {
@@ -220,8 +244,7 @@
 }
 
 .gallery-grid-tile:focus-visible {
-    outline: 3px solid var(--storyboard-blue);
-    outline-offset: 3px;
+    outline: 2px solid #ffffff77;
 }
 
 .storyboard-actions {
@@ -644,6 +667,21 @@
         width: calc(100vw - 54px);
         min-width: 0;
         height: 100%;
+        border-top: 0;
+        overflow: hidden;
+        padding: 16px;
+    }
+
+    .storyboard-gallery.is-grid .gallery-heading {
+        width: auto;
+        height: 28px;
+        margin: 0 0 14px;
+        padding: 0;
+        color: #ddd;
+        background: transparent;
+        font-size: 21px;
+        line-height: 1;
+        letter-spacing: 0;
     }
 
     #gallery-carousel.is-grid {
