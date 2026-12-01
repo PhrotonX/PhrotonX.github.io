@@ -5,6 +5,28 @@ const storyboardRoot = document.querySelector("[data-storyboard]");
 const storyboardCatalogTimers = [];
 loadStoryboardItem(id, storyboardRoot.dataset.storyboardData);
 
+class ImageModal{
+    modal = null;
+    closeBtn = null;
+    description = null;
+    handler = null;
+
+    constructor(){
+        this.modal = document.getElementById("image-modal");
+        this.closeBtn = document.getElementById("image-modal-close-btn");
+        this.description = document.getElementById("image-modal-description");
+        this.handler = document.getElementById("image-modal-handler");
+
+        // Image modal close button
+        this.closeBtn.addEventListener("click", () => {
+            this.modal.style["display"] = "none";
+        });
+    }
+}
+
+var modal = new ImageModal();
+
+
 async function loadStoryboardItem(itemId, jsonPath){
     const json = await loadJSON(jsonPath);
 
@@ -49,6 +71,14 @@ async function loadStoryboardItem(itemId, jsonPath){
             var galleryItem = document.createElement("img");
             galleryItem.src = imagePath.src;
             galleryItem.alt = imagePath.alt || `${item.title} image ${index + 1}`;
+            galleryItem.addEventListener("click", () => imageModalToggle(imagePath));
+            function imageModalToggle(imagePath){
+                modal.modal.style["display"] = "block";
+                modal.handler.setAttribute("src", imagePath.src);
+                modal.handler.setAttribute("alt", imagePath.alt || "");
+                modal.description.innerHTML = imagePath.alt || "";
+            }
+
             galleryItem.dataset.index = String(index);
 
             galleryCarousel.appendChild(galleryItem);

@@ -48,7 +48,8 @@
             "image": "../res/img/Coding Clipart.png",
             "images": [
                 {
-                    "src": "res/img/taxit.png"
+                    "src": "res/img/taxit.png",
+                    "alt": "TaxIT Welcome Page"
                 }
             ],
             "description": [
