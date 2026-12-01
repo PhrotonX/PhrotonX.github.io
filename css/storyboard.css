@@ -130,6 +130,100 @@
     background: var(--storyboard-dark);
 }
 
+.storyboard-gallery.is-grid {
+    flex: 0 0 auto;
+    width: max-content;
+    min-width: min(820px, 82vw);
+    max-width: none;
+}
+
+.storyboard-gallery.is-grid .gallery-controls {
+    display: none;
+}
+
+#gallery-carousel.is-grid {
+    display: grid;
+    grid-template-rows: repeat(var(--gallery-row-count, 1), var(--gallery-tile-height, 100px));
+    grid-auto-flow: column;
+    grid-auto-columns: calc(var(--app-unit) * 4 + var(--app-grid-gap) * 3);
+    gap: var(--app-grid-gap) var(--app-gap);
+    width: max-content;
+    min-width: min(820px, 82vw);
+    flex: 1 1 auto;
+    overflow: hidden;
+    align-content: start;
+}
+
+.gallery-grid-tile {
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    width: calc(var(--app-unit) * 4 + var(--app-grid-gap) * 3);
+    height: var(--gallery-tile-height, 100px);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    color: #fff;
+    background: #00a3ee;
+    cursor: pointer;
+    overflow: hidden;
+    text-align: left;
+}
+
+.gallery-grid-tile .tile-image-viewport {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: #333;
+}
+
+.gallery-grid-tile .tile-thumbnail {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    background: #172f3b;
+}
+
+.gallery-grid-tile .tile-info {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    align-items: flex-end;
+    min-height: 42px;
+    padding: 8px 10px;
+    color: #fff;
+    background: rgba(0, 0, 0, .72);
+}
+
+.gallery-grid-tile .title {
+    flex: 1 1 auto;
+    margin: 0;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.gallery-grid-tile:hover {
+    filter: brightness(1.08);
+}
+
+.gallery-grid-tile:active {
+    transform: scale(.97);
+}
+
+.gallery-grid-tile:focus-visible {
+    outline: 3px solid var(--storyboard-blue);
+    outline-offset: 3px;
+}
+
 .storyboard-actions {
     display: grid;
     grid-template-rows: repeat(auto-fill, var(--storyboard-action-tile-size, 140px));
@@ -259,6 +353,14 @@
     background-color: #000000aa;
     z-index: 999;
     overflow: hidden;
+}
+
+#image-modal:not([open]) {
+    display: none;
+}
+
+#image-modal::backdrop {
+    background: transparent;
 }
 
 #image-modal-handler-wrapper {
@@ -509,6 +611,7 @@
         padding: 0 0 70px 18px;
         scroll-snap-type: x mandatory;
         overflow-x: auto;
+        touch-action: pan-x pan-y;
     }
 
     .storyboard-app article {
@@ -534,6 +637,41 @@
 
     .storyboard-gallery {
         width: calc(100vw - 54px);
+    }
+
+    .storyboard-gallery.is-grid {
+        flex: 0 0 calc(100vw - 54px);
+        width: calc(100vw - 54px);
+        min-width: 0;
+        height: 100%;
+    }
+
+    #gallery-carousel.is-grid {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        grid-auto-columns: auto;
+        grid-auto-rows: clamp(88px, 28vw, 112px);
+        gap: var(--app-grid-gap);
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        height: auto;
+        flex: 1 1 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        align-content: start;
+        overscroll-behavior-y: contain;
+        touch-action: pan-y;
+    }
+
+    .gallery-grid-tile {
+        grid-column: 1;
+        grid-row: auto !important;
+        width: 100% !important;
+        height: clamp(88px, 28vw, 112px) !important;
+        min-width: 0;
+        max-width: 100%;
     }
 
     .storyboard-actions {

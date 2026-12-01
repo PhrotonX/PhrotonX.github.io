@@ -6,25 +6,53 @@ const storyboardCatalogTimers = [];
 loadStoryboardItem(id, storyboardRoot.dataset.storyboardData);
 
 class ImageModal{
-    modal = null;
-    closeBtn = null;
-    description = null;
-    handler = null;
+    constructor() {
+        this.modal = document.getElementById("image-modal") || this.createModal();
+        this.closeBtn = this.modal.querySelector("#image-modal-close-btn");
+        this.description = this.modal.querySelector("#image-modal-description");
+        this.handler = this.modal.querySelector("#image-modal-handler");
 
-    constructor(){
-        this.modal = document.getElementById("image-modal");
-        this.closeBtn = document.getElementById("image-modal-close-btn");
-        this.description = document.getElementById("image-modal-description");
-        this.handler = document.getElementById("image-modal-handler");
-
-        // Image modal close button
-        this.closeBtn.addEventListener("click", () => {
-            this.modal.style["display"] = "none";
+        this.closeBtn.addEventListener("click", () => this.close());
+        this.modal.addEventListener("click", event => {
+            if (event.target === this.modal) this.close();
         });
+        this.modal.addEventListener("close", () => {
+            this.modal.style.display = "none";
+        });
+    }
+
+    createModal() {
+        const dialog = document.createElement("dialog");
+        dialog.id = "image-modal";
+        dialog.innerHTML = `
+            <div class="absolute-header-wrapper">
+                <button id="image-modal-close-btn" class="back-button button-circle button-icon" type="button" aria-label="Close image">
+                    <span class="mif-cross-light mif-2x"></span>
+                </button>
+            </div>
+            <div id="image-modal-handler-wrapper">
+                <img id="image-modal-handler" alt="">
+            </div>
+            <p id="image-modal-description"></p>`;
+        document.body.appendChild(dialog);
+        return dialog;
+    }
+
+    open(image) {
+        this.handler.src = image.src;
+        this.handler.alt = image.alt || "";
+        this.description.textContent = image.alt || "";
+        this.modal.style.display = "block";
+        if (!this.modal.open) this.modal.showModal();
+    }
+
+    close() {
+        if (this.modal.open) this.modal.close();
+        this.modal.style.display = "none";
     }
 }
 
-var modal = new ImageModal();
+const modal = new ImageModal();
 
 
 async function loadStoryboardItem(itemId, jsonPath){
@@ -62,37 +90,7 @@ async function loadStoryboardItem(itemId, jsonPath){
     await renderStoryboardCatalogSections(item);
     initializeStoryboardNavigation();
 
-    // Set images
-    var galleryCarousel = document.getElementById("gallery-carousel");
-    var imagePaths = item.images || [];
-    document.getElementById("gallery-count").innerText = `${imagePaths.length} IMAGE${imagePaths.length === 1 ? "" : "S"}`;
-    if(imagePaths.length){
-        imagePaths.forEach((imagePath, index) => {
-            var galleryItem = document.createElement("img");
-            galleryItem.src = imagePath.src;
-            galleryItem.alt = imagePath.alt || `${item.title} image ${index + 1}`;
-            galleryItem.addEventListener("click", () => imageModalToggle(imagePath));
-            function imageModalToggle(imagePath){
-                modal.modal.style["display"] = "block";
-                modal.handler.setAttribute("src", imagePath.src);
-                modal.handler.setAttribute("alt", imagePath.alt || "");
-                modal.description.innerHTML = imagePath.alt || "";
-            }
-
-            galleryItem.dataset.index = String(index);
-
-            galleryCarousel.appendChild(galleryItem);
-
-            var indicator = document.createElement("button");
-            indicator.type = "button";
-            indicator.className = "gallery-indicator";
-            indicator.ariaLabel = `Show image ${index + 1}`;
-            indicator.addEventListener("click", () => {
-                galleryItem.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" });
-            });
-            document.getElementById("gallery-indicators").appendChild(indicator);
-        });
-    }
+    renderStoryboardGallery(item);
 
     function initializeStoryboardNavigation() {
         document.querySelectorAll(".storyboard-command a").forEach(link => {
@@ -106,27 +104,142 @@ async function loadStoryboardItem(itemId, jsonPath){
         });
     }
 
-    const images = [...galleryCarousel.querySelectorAll("img")];
+    document.body.dataset.ready = "true";
+}
+
+function renderStoryboardGallery(item) {
+    const gallery = document.getElementById("gallery");
+    const imageContainer = document.getElementById("gallery-carousel");
+    const controls = gallery.querySelector(".gallery-controls");
+    document.getElementById("gallery-indicators").replaceChildren();
+    const images = item.images || [];
+    const isGrid = item.galleryIsGrid !== false;
+
+    imageContainer.replaceChildren();
+    imageContainer.classList.toggle("is-grid", isGrid);
+    gallery.classList.toggle("is-grid", isGrid);
+    controls.hidden = isGrid;
+    document.getElementById("gallery-count").textContent =
+        `${images.length} IMAGE${images.length === 1 ? "" : "S"}`;
+
+    if (isGrid) {
+        images.forEach((image, index) => {
+            const tile = document.createElement("button");
+            tile.type = "button";
+            tile.className = "gallery-grid-tile tile item-tile catalog-tile wide";
+            tile.setAttribute("aria-label", `View ${image.alt || `${item.title} image ${index + 1}`}`);
+
+            const viewport = document.createElement("span");
+            viewport.className = "tile-image-viewport";
+            const thumbnail = document.createElement("img");
+            thumbnail.className = "tile-thumbnail current";
+            thumbnail.src = image.src;
+            thumbnail.alt = "";
+            viewport.appendChild(thumbnail);
+            tile.appendChild(viewport);
+
+            const info = document.createElement("span");
+            info.className = "tile-info";
+            const title = document.createElement("span");
+            title.className = "title";
+            title.textContent = image.alt || `${item.title} image ${index + 1}`;
+            info.appendChild(title);
+            tile.appendChild(info);
+            tile.addEventListener("click", () => modal.open(image));
+            imageContainer.appendChild(tile);
+        });
+
+        updateStoryboardGalleryGrid();
+        return;
+    }
+
+    images.forEach((image, index) => {
+        const galleryItem = document.createElement("img");
+        galleryItem.src = image.src;
+        galleryItem.alt = image.alt || `${item.title} image ${index + 1}`;
+        galleryItem.dataset.index = String(index);
+        galleryItem.addEventListener("click", () => modal.open(image));
+        imageContainer.appendChild(galleryItem);
+
+        const indicator = document.createElement("button");
+        indicator.type = "button";
+        indicator.className = "gallery-indicator";
+        indicator.setAttribute("aria-label", `Show image ${index + 1}`);
+        indicator.addEventListener("click", () => {
+            galleryItem.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" });
+        });
+        document.getElementById("gallery-indicators").appendChild(indicator);
+    });
+
+    const previous = document.getElementById("gallery-previous");
+    const next = document.getElementById("gallery-next");
     const updateGalleryState = () => {
-        const index = Math.round(galleryCarousel.scrollLeft / galleryCarousel.clientWidth);
+        const index = Math.round(imageContainer.scrollLeft / imageContainer.clientWidth);
         document.querySelectorAll(".gallery-indicator").forEach((indicator, indicatorIndex) => {
             indicator.classList.toggle("is-selected", indicatorIndex === index);
         });
-        document.getElementById("gallery-previous").disabled = index <= 0;
-        document.getElementById("gallery-next").disabled = index >= images.length - 1;
+        previous.disabled = index <= 0 || !images.length;
+        next.disabled = index >= images.length - 1 || !images.length;
     };
 
-    document.getElementById("gallery-previous").addEventListener("click", () => {
-        galleryCarousel.scrollBy({ left: -galleryCarousel.clientWidth, behavior: "smooth" });
+    previous.addEventListener("click", () => {
+        imageContainer.scrollBy({ left: -imageContainer.clientWidth, behavior: "smooth" });
     });
-    document.getElementById("gallery-next").addEventListener("click", () => {
-        galleryCarousel.scrollBy({ left: galleryCarousel.clientWidth, behavior: "smooth" });
+    next.addEventListener("click", () => {
+        imageContainer.scrollBy({ left: imageContainer.clientWidth, behavior: "smooth" });
     });
-    galleryCarousel.addEventListener("scroll", updateGalleryState, { passive: true });
+    imageContainer.addEventListener("scroll", updateGalleryState, { passive: true });
     updateGalleryState();
-
-    document.body.dataset.ready = "true";
 }
+
+function updateStoryboardGalleryGrid() {
+    const gallery = document.getElementById("gallery");
+    const grid = document.getElementById("gallery-carousel");
+    if (!gallery?.classList.contains("is-grid") || !grid) return;
+
+    if (window.matchMedia("(max-width: 700px)").matches) {
+        gallery.style.removeProperty("width");
+        grid.style.removeProperty("width");
+        grid.style.removeProperty("--gallery-tile-height");
+        grid.style.removeProperty("--gallery-row-count");
+        grid.querySelectorAll(".gallery-grid-tile").forEach(tile => {
+            tile.style.removeProperty("height");
+            tile.style.removeProperty("width");
+            tile.style.removeProperty("grid-row");
+            tile.style.removeProperty("grid-column");
+        });
+        return;
+    }
+
+    const unit = Math.min(48, Math.max(32, window.innerWidth * 0.05));
+    const tileHeight = unit * 2 + 4;
+    const gap = parseFloat(getComputedStyle(grid).rowGap) || 4;
+    const columnGap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+    const headingHeight = gallery.querySelector(".gallery-heading").getBoundingClientRect().height;
+    const availableHeight = Math.max(1, gallery.clientHeight - headingHeight);
+    const rows = Math.max(1, Math.floor((availableHeight + gap) / (tileHeight + gap)));
+    const tileCount = grid.querySelectorAll(".gallery-grid-tile").length;
+    const columns = Math.max(1, Math.ceil(tileCount / rows));
+    const tileWidth = unit * 4 + 12;
+    const minWidth = Math.min(820, window.innerWidth * 0.82);
+    const matrixWidth = columns * tileWidth + (columns - 1) * columnGap;
+    const galleryWidth = Math.max(minWidth, matrixWidth);
+
+    grid.style.setProperty("--gallery-tile-height", `${tileHeight}px`);
+    grid.style.setProperty("--gallery-row-count", rows);
+    grid.style.width = `${galleryWidth}px`;
+    gallery.style.width = `${galleryWidth}px`;
+    grid.querySelectorAll(".gallery-grid-tile").forEach((tile, index) => {
+        tile.style.height = `${tileHeight}px`;
+        tile.style.width = `${tileWidth}px`;
+        tile.style.gridRow = `${(index % rows) + 1}`;
+        tile.style.gridColumn = `${Math.floor(index / rows) + 1}`;
+    });
+}
+
+window.addEventListener("resize", () => {
+    window.requestAnimationFrame(updateStoryboardGalleryGrid);
+});
 
 async function renderStoryboardCatalogSections(item) {
     const container = document.getElementById("storyboard-catalog-sections");
