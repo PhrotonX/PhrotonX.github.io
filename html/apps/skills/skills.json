@@ -59,9 +59,9 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "2",
+            "proficiency": "3",
             "description": [
-                "<b>Note:</b> Has knowledge and skills in CSS, but not skilled in making front-end designs."
+                "<b>Note:</b> Has knowledge and skills in CSS, but not skilled in making attractive front-end designs."
             ],
             "hidden": false
         },
@@ -82,7 +82,7 @@
             ],
             "proficiency": "6",
             "description": [
-                "<b>Note:</b> Has knowledge and skills in HTML, but not skilled in making front-end designs."
+                "<b>Note:</b> Is proficient in HTML, but not skilled in making attractive front-end designs."
             ],
             "hidden": false
         },
@@ -166,7 +166,7 @@
                     "progress": "November 2025"
                 }
             ],
-            "proficiency": "3",
+            "proficiency": "4",
             "description": [
                 "Used to develop Android apps with Android Studio.",
                 "Used to develop simple extensions for MIT App Inventor",
@@ -282,7 +282,7 @@
             ],
             "proficiency": "2",
             "description": [
-                "Used on NeetCode."
+                "Used on NeetCode and also on making dynamic link libraries."
             ],
             "hidden": false
         },
@@ -367,7 +367,7 @@
             ],
             "proficiency": "6",
             "description": [
-                "Used on system documentation."
+                "Used on making system documentation."
             ],
             "hidden": false
         },
@@ -498,8 +498,7 @@
             ],
             "proficiency": "3",
             "description": [
-                "Used on making 2D games",
-                "Was abandoned since making games do not make any real world value or contribution to the society, and games makes people get addicted."
+                "Used on making 2D games"
             ],
             "hidden": false
         },
@@ -518,7 +517,26 @@
                 }
             ],
             "description": [
-                ""
+                "Is honest from my mistakes and takes accountability over it."
+            ],
+            "hidden": false
+        },
+        {
+            "id": "988ba743-e2a9-4308-9e2c-df7965fba52f",
+            "category": "Soft Skill",
+            "type": "Soft Skill",
+            "title": "Adaptability - Soft Skill",
+            "date": [
+                {
+                    "year": 2025,
+                    "month": 1,
+                    "day": 1,
+                    "item": "01",
+                    "progress": "Present"
+                }
+            ],
+            "description": [
+                "Has the capability to adapt to different technologies and apply similarly learned skills to other work. E.g. applying my learned back-end skills from Laravel to ASP.NET without causing too much delay on system development."
             ],
             "hidden": false
         },
@@ -591,7 +609,8 @@
             ],
             "proficiency": "5",
             "description": [
-                ""
+                "Used as a version control system.",
+                "Knows how to use git branches, commits, fetch, merge, pull, and other commands."
             ],
             "hidden": false
         },
@@ -611,7 +630,24 @@
             ],
             "proficiency": "5",
             "description": [
-                ""
+                "Used to manage git repositories.",
+                "Has used GitHub actions, issues, organization, projects, pull requests, among others.",
+                "Has used to collaborate with other teammates while building a system.",
+                "Used to distribute and organize tasks among teammates.",
+                "Used to manage the codebase such as merging pull requests and reviewing code.",
+                "Used to manage software releases.",
+                "Used to publish private NuGet packages."
+            ],
+            "button": [
+                {
+                    "content": "View my Profile",
+                    "action": "href=https://github.com/PhrotonX/",
+                    "target": "_blank",
+                    "icon": "mif-github"
+                }
+            ],
+            "notes":[
+                "Most of my repositories are private and not open-source."
             ],
             "hidden": false
         },
@@ -631,7 +667,7 @@
             ],
             "proficiency": "2",
             "description": [
-                ""
+                "Services used: Azure Web Service, Azure MySQL Flexible Server, Azure Key Vault"
             ],
             "hidden": false
         },
@@ -651,7 +687,8 @@
             ],
             "proficiency": "3",
             "description": [
-                ""
+                "A very cheap hosting service",
+                "Used to deploy web services used for staging or testing purposes."
             ],
             "hidden": false
         },
@@ -691,7 +728,8 @@
             ],
             "proficiency": "2",
             "description": [
-                "Used to test Ethereum smart contracts"
+                "Was used to create live notifications that mobile devices can receive.",
+                "Was used on my school project called \"SOSPampanga\"."
             ],
             "hidden": false
         },
@@ -714,7 +752,7 @@
                 "My first IDE",
                 "Used to develop CLI applications and other various desktop applications.",
                 "Used to train myself in computer programming.",
-                "Was abandoned due to a severe memory leak on latest Code::Blocks versions. It occurs on program startup or the splash screen."
+                "Was abandoned due to a severe memory leak on latest Code::Blocks versions. It occurs on program startup or the splash screen. And also due to my preference to Visual Studio over COde::Blocks."
             ],
             "hidden": false
         },
@@ -734,7 +772,7 @@
             ],
             "proficiency": "2",
             "description": [
-                "Used to convert coordinates to location addresses. "
+                "Used to convert coordinates to location addresses."
             ],
             "hidden": false
         },
@@ -754,7 +792,7 @@
             ],
             "proficiency": "2",
             "description": [
-                "Used to provide map controls."
+                "Used to provide map controls on a website."
             ],
             "hidden": false
         },

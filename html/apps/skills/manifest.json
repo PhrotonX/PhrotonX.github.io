@@ -5,7 +5,20 @@
     "external_live_tile": false,
     "external_live_tile_url": null,
     "live_tile_type": "json",
-    "live_tile": null,
+    "live_tile": [
+        {
+            "heading": "C#",
+            "content": "I speak C#"
+        },
+        {
+            "heading": "Adaptability",
+            "content": "Soft skill"
+        },
+        {
+            "heading": "Click here",
+            "content": "to see more skills"
+        }
+    ],
     "display_original_tile": true,
     "color": "#999999"
 }
