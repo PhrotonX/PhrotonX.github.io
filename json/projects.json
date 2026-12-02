@@ -56,8 +56,10 @@
                 "Prototype Thesis Project",
                 "Was the Lead Developer and was responsible for building the back-end of the web application.",
                 "Was <u>not</u> responsible for the front-end or the UI",
-                "Written in ASP.NET Core and C#",
-                "Has Blockchain Integration with Solidity and Sepolia testnet"
+                "Developed a system that uses ASP.NET 10, C#, an Ethereum Network called Sepolia Testnet, and Solidity Programming Language.",
+                "Responsible for developing the back-end components of the system.",
+                "Designed for Sole Proprietorship MSMEs in Pampanga, Philippines",
+                "Implemented blockchain-based verification of journal integrity using cryptographic hashes."
             ],
             "skills": [
                 {"id": "16be2a87-4597-4aac-ad56-9c47b33d0fc8"},
@@ -94,7 +96,7 @@
             "description": [
                 "Prototype School Project",
                 "Client-side is written on .NET MAUI 9, while the server-side was written on ASP.NET Core 9",
-                "Runs on Android and Windows. It was originally intended for iOS, but the requirements to develop an iOS system was unfeasible since it needed a real Mac computer.",
+                "Runs on Android and Windows. It was originally intended to include iOS support, but the requirements to develop an iOS system was unfeasible since it needed a real Mac computer.",
                 "An application used to manage patient records with syncing capabilities based on a System Requirement Specification from a clinic."
             ],
             "skills": [
@@ -191,7 +193,8 @@
                 "Client Website",
                 "Built on Laravel",
                 "Designed to handle event booking and to advertise services offered by the business.",
-                "Has notification system through email to remind clients of their booked event with the ability to cancel their bookings."
+                "Has notification system through email to remind clients of their booked event with the ability to cancel their bookings.",
+                "Was my first real-world system intended for real users (freelancing project)."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -393,7 +396,8 @@
             ],
             "description": [
                 "Was built on Android SDK with Java and partly Kotlin",
-                "Supports basic CRUD operation"
+                "Supports basic CRUD operation",
+                "Was made to learn how to develop Android apps and gain experience in mobile app development."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -448,7 +452,7 @@
             ],
             "description": [
                 "This website",
-                "The older variant consisted of a more basic UI and protest against the locking down of Android ecosystem."
+                "The newer variant is heavily inspired by Windows 8. The older variant consisted of a more basic UI."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -568,7 +572,8 @@
                 }
             ],
             "description": [
-                "Built on C++ and Win32 API"
+                "Built on C++ and Win32 API",
+                "A simple notepad-like application."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -679,7 +684,8 @@
             ],
             "description": [
                 "<strong>Shelved: </strong>Needed more priority on a school project called The Compawnions",
-                "Is built on Laravel."
+                "Is built on Laravel.",
+                "Was created to learn how to make websites and also the MVC architecture."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -759,7 +765,8 @@
             "description": [
                 "<strong>Shelved: </strong>Needed more priority on a capstone project which is also written in C# and .NET.",
                 "Is built on C# and .NET UWP.",
-                "Aims to offer an IDE-like experience for XML with XMLPFC as default XML linter."
+                "Aims to offer an IDE-like experience for XML with XMLPFC as default XML linter.",
+                "Was made to make me get familiarized in .NET technologies."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -792,7 +799,8 @@
                 "Dynamic Link Library",
                 "Also known as <b>eXtensible Markup Language Parser for C++</b>.",
                 "Original name was <b>XMLPLNCFCPP</b> or <b>eXtensible Markup Language Parser, Linter, and Checker for C++</b>.",
-                "Is built on C++."
+                "Is built on C++.",
+                "Was intended to be used by another project named Xlintax to learn how DLLs work."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -857,7 +865,8 @@
             "description": [
                 "<strong>Shelved: </strong>Needed more priority on school projects.",
                 "Took almost 4 years trying to develop this application but it needed a rewrite. However, this led into learning from several mistakes and allowed the developer from writing a more maintainable code for different applications.",
-                "Built with C++ &amp; SFML"
+                "Built with C++ &amp; SFML",
+                "Was made to enhance my computer programming skills in general before getting into college."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -899,7 +908,8 @@
             ],
             "description": [
                 "<strong>Shelved: </strong>Needed more priority on school projects.",
-                "Was written in Java."
+                "Was written in Java.",
+                "Was made to enhance my Java skills."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -926,7 +936,7 @@
             "description": [
                 "Library for C++",
                 "Derived from the same technologies as Militia SFML.",
-                "Is not prioritized in favor of DZ3D Engine."
+                "Was not prioritized in favor of DZ3D Engine."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -959,7 +969,8 @@
                 }
             ],
             "description": [
-                "This app strives to solve the eight queens problem by guessing the (or thinking of an) algorithm without using AI."
+                "This app strives to solve the eight queens problem by guessing the (or thinking of an) algorithm without using AI.",
+                "Was shelved to prioritize school projects."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -994,7 +1005,8 @@
             "image": "../res/img/Coding Clipart.png",
             "description": [
                 "<strong>Shelved: </strong>Zero priority.",
-                "Is built on .NET UWP."
+                "Is built on .NET UWP.",
+                "Was shelved for being too simple."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -1023,7 +1035,8 @@
             "image": "../res/img/Coding Clipart.png",
             "description": [
                 "<strong>Shelved: </strong>Zero priority.",
-                "Is built on C++ and Win32 API"
+                "Is built on C++ and Win32 API",
+                "Was shelved for being too simple."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -1048,18 +1061,15 @@
             ],
             "image": "../res/img/projects/Coding Clipart.png",
             "description": [
-                "This game contains large amount of bad practices",
+                "Was one of my first projects when I was young.",
                 "CLI Application",
-                "Built with C++ &amp; SFML"
+                "Built with C++"
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "1a47dba7-8c80-441d-993e-684b4bd261a3"}
-            ],
-            "note": [
-                "<b>Poor Quality Application</b>"
             ],
             "button": [
                 {
@@ -1088,16 +1098,14 @@
             ],
             "image": "../res/img/Coding Clipart.png",
             "description": [
-                "Is built on C++"
+                "Is built on C++",
+                "Was one of my first projects when I was young."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "1a47dba7-8c80-441d-993e-684b4bd261a3"}
-            ],
-            "note": [
-                "<b>Poor Quality Application</b>"
             ],
             "hidden": false
         }
