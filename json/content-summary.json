@@ -2,8 +2,8 @@
     "tile": [
         {
             "title": "Clients Served",
-            "content": "0",
-            "description": "Currently serving two clients.",
+            "content": "1",
+            "description": "Currently serving no clients.",
             "size": "small"
         },
         {
