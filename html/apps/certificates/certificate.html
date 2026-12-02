@@ -27,11 +27,16 @@
                     </a>
                 </div>
             </div>
-            <div class="storyboard-command">
-                <a href="index.html">All certificates</a>
-                <span aria-hidden="true">/</span>
-                <span id="project-counter">Certificate</span>
-            </div>
+            <!-- <div class="storyboard-command">
+                
+            </div> -->
+            <nav class="storyboard-command" aria-label="Sections">
+                    <a id="overview-tab" href="#general">Overview</a>
+                    <a id="gallery-tab" href="#gallery">Gallery</a>
+                    <a id="links-tab" href="#storyboard-actions">Links</a>
+                    <a id="skills-tab" href="#storyboard-catalog-sections" id="catalog-sections-command" hidden>Skills</a>
+                    <a id="notes-tab" href="#notes">Notes</a>
+                </nav>
         </header>
         <main>
             <article>
@@ -55,8 +60,10 @@
                         <button id="gallery-next" type="button" aria-label="Next image"><span class="mif-arrow-right mif-1x"></span></button>
                     </div>
                 </section>
-                <aside class="storyboard-rail">
-                    <span class="summary-label">Others</span>
+                <div class="storyboard-actions" id="storyboard-actions" aria-label="Project actions">
+                </div>
+                <aside class="storyboard-rail" id="notes">
+                    <span class="summary-label">NOTES</span>
                     <a href="index.html">Browse more certificates <span class="mif-arrow-right mif-1x"></span></a>
                 </aside>
             </article>

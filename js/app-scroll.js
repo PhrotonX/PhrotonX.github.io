@@ -1,4 +1,12 @@
 (() => {
+    var tabletBack = document.querySelector(".back-button");
+    if(tabletBack){
+        tabletBack.addEventListener("click", (event) => {
+            event.preventDefault();
+            window.history.back();
+        });
+    }
+
     if (!document.querySelector(".mobile-navigation")) {
         const navigation = document.createElement("nav");
         navigation.className = "mobile-navigation";

@@ -209,7 +209,6 @@
     min-width: 0;
     height: 100%;
     min-height: 0;
-    object-fit: contain;
     background: #172f3b;
 }
 
@@ -524,7 +523,15 @@
 }
 
 #gallery-carousel::-webkit-scrollbar {
-    display: none;
+    height: 10px;
+}
+
+#gallery-carousel::-webkit-scrollbar-thumb {
+    background: #777;
+}
+
+#gallery-carousel::-webkit-scrollbar-track {
+    background: #222;
 }
 
 #gallery-carousel img {
@@ -701,6 +708,21 @@
         align-content: start;
         overscroll-behavior-y: contain;
         touch-action: pan-y;
+        scrollbar-width: auto;
+        scrollbar-color: #777 #222;
+    }
+
+    #gallery-carousel.is-grid::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+
+    #gallery-carousel.is-grid::-webkit-scrollbar-thumb {
+        background: #777;
+    }
+
+    #gallery-carousel.is-grid::-webkit-scrollbar-track {
+        background: #222;
     }
 
     .gallery-grid-tile {
