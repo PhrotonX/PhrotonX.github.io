@@ -13,23 +13,23 @@
         },
         {
             "heading": "8 years",
-            "content": "Of learning to code",
-            "image": "res/profile_wide.png"
+            "content": "Of learning to code"
         },
         {
             "heading": "0 years",
-            "content": "Of work experience",
-            "image": "res/profile_wide.png"
+            "content": "Of work experience"
+        },
+        {
+            "heading": "1 client",
+            "content": "Served under freelancing"
         },
         {
             "heading": "Currently learning",
-            "content": ".NET Core-related technologies.",
-            "image": "res/profile_wide.png"
+            "content": ".NET Core-related technologies."
         },
         {
             "heading": "Resume & CV",
-            "content": "Click here to download",
-            "image": "res/profile_wide.png"
+            "content": "Click here for the download button"
         }
     ]
 }

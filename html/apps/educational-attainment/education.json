@@ -14,7 +14,9 @@
                 }
             ],
             "description": [
-                "Pampanga State University - Don Honorio Ventura Campus"
+                "Pampanga State University - Don Honorio Ventura Campus",
+                "Thesis: Tax-IT: Development of a Web-Based Bookkeeping and Automated Tax Computation System for MSMEs with Blockchain Integration",
+                "Relevant Coursework: Fundamentals of Programming (C++), Discrete Structures, Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Systems Analysis and Design, Software Engineering, Mobile Application Development, Web Application Development, Applications Development and Emerging Technologies, Programming Languages, Information Assurance and Security, Computational Science, Automata Theory and Formal Languages, Parallel and Distributed Computing"
             ],
             "hidden": false
         },
@@ -28,11 +30,14 @@
                     "month": 8,
                     "day": 1,
                     "item": "01",
-                    "progress": "2023"
+                    "progress": "June 2023"
                 }
             ],
             "description": [
-                "Next Generation Technological College - San Simon Campus"
+                "Next Generation Technological College - San Simon Campus",
+                "Learned how to build websites using HTML, CSS, JavaScript, and also PHP and XML.",
+                "Research: Privacy Awareness on the Internet and its Importance to Grade 11 Students",
+                "Relevant Coursework: Computer Programming (Web Development) for two semesters."
             ],
             "hidden": false
         }
