@@ -2,6 +2,38 @@
     "item": [
         {
             "id": "7aee708c-b78a-425c-8596-01f448257428",
+            "category": "General",
+            "title": "Cisco - Introduction to Data Science",
+            "date": [
+                {
+                    "year": 2026,
+                    "month": 2,
+                    "day": 21,
+                    "item": "01",
+                    "progress": ""
+                }
+            ],
+            "images": [
+                {
+                    "src": "res/img/cisco_intro_ds.png",
+                    "alt": "Certificate"
+                }
+            ],
+            "galleryIsGrid": false,
+            "description": [
+                "From DICT-ITU DTC Initiative on Cisco Networking Academy"
+            ],
+            "button": [
+                {
+                    "content": "View Badge",
+                    "action": "href=https://www.credly.com/badges/810cf50c-2bc4-4ee6-8e77-d85dd3291bc0/public_url",
+                    "target": "_blank"
+                }
+            ],
+            "hidden": false
+        },
+        {
+            "id": "7aee708c-b78a-425c-8596-01f448257428",
             "category": "Related to Coding",
             "title": "TESDA - Android Mobile Apps Development for Beginners",
             "date": [
@@ -51,6 +83,18 @@
             ],
             "description": [
                 "Learned Python Programming Language"
+            ],
+            "button": [
+                {
+                    "content": "View Badge 1",
+                    "action": "href=https://www.credly.com/badges/74bcf789-b5ab-41f0-9517-da150cdca0f9/public_url",
+                    "target": "_blank"
+                },
+                {
+                    "content": "View Badge 2",
+                    "action": "href=https://www.credly.com/badges/d1bb443c-8adc-477e-a3b1-a952c9cd84b8/public_url",
+                    "target": "_blank"
+                }
             ],
             "hidden": false
         }
