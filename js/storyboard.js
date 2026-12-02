@@ -125,6 +125,13 @@ function renderStoryboardGallery(item) {
         ? ""
         : `${images.length} IMAGE${images.length === 1 ? "" : "S"}`;
 
+    if(images.length == 0){
+        gallery.style["display"] = "none";
+        var galleryTab = document.getElementById("gallery-tab");
+        galleryTab.style["display"] = "none";
+        return;
+    }
+
     if (isGrid) {
         images.forEach((image, index) => {
             const tile = document.createElement("button");

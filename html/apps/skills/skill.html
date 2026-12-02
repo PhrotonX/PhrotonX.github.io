@@ -27,11 +27,12 @@
                     </a>
                 </div>
             </div>
-            <div class="storyboard-command">
-                <a href="index.html">All skills</a>
-                <span aria-hidden="true">/</span>
-                <span id="project-counter">Skill</span>
-            </div>
+            <nav class="storyboard-command" aria-label="Sections">
+                <a id="overview-tab" href="#general">Overview</a>
+                <a id="gallery-tab" href="#gallery">Gallery</a>
+                <a id="skills-tab" href="#storyboard-catalog-sections" id="catalog-sections-command" hidden>Skills</a>
+                <a id="notes-tab" href="#notes">Notes</a>
+            </nav>
         </header>
         <main>
             <article>
@@ -55,8 +56,8 @@
                         <button id="gallery-next" type="button" aria-label="Next image"><span class="mif-arrow-right mif-1x"></span></button>
                     </div>
                 </section>
-                <aside class="storyboard-rail">
-                    <span class="summary-label">Others</span>
+                <aside class="storyboard-rail" id="notes">
+                    <span class="summary-label">Notes</span>
                     <a href="index.html">Browse more skills <span class="mif-arrow-right mif-1x"></span></a>
                 </aside>
             </article>

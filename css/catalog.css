@@ -90,7 +90,8 @@
     grid-template-rows: repeat(var(--catalog-row-count), var(--catalog-tile-height));
     grid-auto-flow: column;
     grid-auto-columns: calc(var(--app-unit) * 4 + var(--app-grid-gap) * 3);
-    gap: var(--app-grid-gap) var(--app-gap);
+    /* gap: var(--app-grid-gap) var(--app-gap); */
+    gap: var(--app-grid-gap);
     width: max-content;
     height: min(60vh, calc(100vh - 250px));
     min-height: 120px;
