@@ -48,12 +48,29 @@
             "image": "../res/img/Coding Clipart.png",
             "images": [
                 {
-                    "src": "res/img/taxit.png",
+                    "src": "res/img/taxIt/image1.png",
                     "alt": "TaxIT Welcome Page"
+                },
+                {
+                    "src": "res/img/taxIt/image2.png",
+                    "alt": "Dashboard Page"
+                },
+                {
+                    "src": "res/img/taxIt/image3.png",
+                    "alt": "Chart of Accounts Page"
+                },
+                {
+                    "src": "res/img/taxIt/image4.png",
+                    "alt": "Journal Entries Page"
+                },
+                {
+                    "src": "res/img/taxIt/image5.png",
+                    "alt": "Blockchain Verification Page"
                 }
             ],
             "description": [
                 "Prototype Thesis Project",
+                "Thesis: Tax-IT: Development of a Web-Based Bookkeeping and Automated Tax Computation System for MSMEs with Blockchain Integration",
                 "Was the Lead Developer and was responsible for building the back-end of the web application.",
                 "Was <u>not</u> responsible for the front-end or the UI",
                 "Developed a system that uses ASP.NET 10, C#, an Ethereum Network called Sepolia Testnet, and Solidity Programming Language.",
@@ -194,7 +211,7 @@
                 "Built on Laravel",
                 "Designed to handle event booking and to advertise services offered by the business.",
                 "Has notification system through email to remind clients of their booked event with the ability to cancel their bookings.",
-                "Was my first real-world system intended for real users (freelancing project)."
+                "Was my first real-world system that was intended for real users (freelancing project)."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -293,12 +310,13 @@
             "images": [
                 {
                     "src": "res/img/sosPampanga.png",
-                    "alt": "Screenshot of the app"
+                    "alt": "Screenshot of the app during the development."
                 }
             ],
             "description": [
-                "Client-side was built on MIT App Inventor, while the server-side was built on ASP.NET Core and hosted through Microsoft Azure and also Google Firebase for live emergency alerts.",
-                "Was built to allow any anonymous users to make an emergency alert that also alerts other instances of devices running online."
+                "Client-side was built on MIT App Inventor, while the server-side was built on ASP.NET Core with REST APIs and hosted through Microsoft Azure using Azure App Service and Azure MySQL Flexible Server, and also Google Firebase for live emergency alerts.",
+                "Was built to allow any anonymous users to make an emergency alert that also alerts other instances of devices running online.",
+                "This system marks my shift from Laravel to ASP.NET Core. It also marks my decision to stay in C# or .NET technologies after years of exploring the right track for me."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -382,10 +400,10 @@
             "date": [
                 {
                     "year": 2024,
-                    "month": 2,
-                    "day": "00",
+                    "month": 3,
+                    "day": "12",
                     "item": "01",
-                    "progress": "2025"
+                    "progress": "March 30, 2025"
                 }
             ],
             "image": "../res/img/projects/notesForAndroid.png",
@@ -525,7 +543,8 @@
                 {
                     "year": 2021,
                     "month": 6,
-                    "progress": "May 2022"
+                    "day": 5,
+                    "progress": "May 18, 2022"
                 }
             ],
             "image": "../res/img/projects/uuidGen.png",
@@ -562,7 +581,8 @@
                 {
                     "year": 2021,
                     "month": 3,
-                    "progress": "May 2021"
+                    "day": 29,
+                    "progress": "April 7, 2021"
                 }
             ],
             "image": "../res/img/projects/textPad.png",
@@ -597,7 +617,8 @@
             "date": [
                 {
                     "year": 2021,
-                    "month": 11,
+                    "month": 12,
+                    "day": 1,
                     "progress": "April 2022"
                 }
             ],
@@ -641,13 +662,14 @@
                 {
                     "year": 2025,
                     "month": 3,
+                    "day": 1,
                     "progress": "May 2025"
                 }
             ],
             "images": [
                 {
                     "src": "res/img/theCompawnions.png",
-                    "alt": "An image of a website"
+                    "alt": "Homepage"
                 }
             ],
             "description": [
@@ -671,8 +693,9 @@
             "date": [
                 {
                     "year": 2023,
-                    "month": 2,
-                    "progress": "March 2025"
+                    "month": 3,
+                    "day": 31,
+                    "progress": "January 2, 2024"
                 }
             ],
             "image": "../res/img/Web Icon with Mouse Pointer.png",
@@ -685,7 +708,7 @@
             "description": [
                 "<strong>Shelved: </strong>Needed more priority on a school project called The Compawnions",
                 "Is built on Laravel.",
-                "Was created to learn how to make websites and also the MVC architecture."
+                "Was created to learn how to make websites with Laravel Framework and also the MVC architecture."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -717,6 +740,7 @@
                 {
                     "year": 2024,
                     "month": 4,
+                    "day": 1,
                     "progress": "January 2025"
                 }
             ],
@@ -908,7 +932,7 @@
             ],
             "description": [
                 "<strong>Shelved: </strong>Needed more priority on school projects.",
-                "Was written in Java.",
+                "Was written in Java and used Java AWT.",
                 "Was made to enhance my Java skills."
             ],
             "skills": [
@@ -927,9 +951,7 @@
                 {
                     "year": 2021,
                     "month": 8,
-                    "day": "01",
-                    "item": "01",
-                    "progress": "Present"
+                    "day": 21
                 }
             ],
             "image": "../res/img/Coding Clipart.png",
@@ -999,7 +1021,8 @@
                 {
                     "year": 2023,
                     "month": 4,
-                    "progress": "April 2023 (Shelved)"
+                    "day": 17,
+                    "progress": "April 18, 2023 (Shelved)"
                 }
             ],
             "image": "../res/img/Coding Clipart.png",
@@ -1019,7 +1042,7 @@
             "note": [
                 "<b>The code is closed-source and it is soon open for code request.</b>"
             ],
-            "hidden": false
+            "hidden": true
         },
         {
             "id": "7a193f04-1bfd-4408-a448-14499091c5b9",
@@ -1029,7 +1052,8 @@
                 {
                     "year": 2022,
                     "month": 3,
-                    "progress": "May 2022 (Shelved)"
+                    "day": 21,
+                    "progress": "May 7, 2022 (Shelved)"
                 }
             ],
             "image": "../res/img/Coding Clipart.png",
@@ -1056,7 +1080,8 @@
                 {
                     "year": 2020,
                     "month": 7,
-                    "progress": "May 2021"
+                    "day": 8,
+                    "progress": "May 7, 2021"
                 }
             ],
             "image": "../res/img/projects/Coding Clipart.png",
@@ -1093,6 +1118,7 @@
                 {
                     "year": 2020,
                     "month": 4,
+                    "day": 1,
                     "progress": "November 2020"
                 }
             ],
