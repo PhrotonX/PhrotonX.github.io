@@ -18,7 +18,7 @@
                 "Planned to build a POS system that is highly modularized to fit client needs.",
                 "Planned to be an offline-first desktop application with an optional centralized server.",
                 "Planned to have a highly customizable UI to fit client needs.",
-                "Planned to be sold to my clients if there are any.",
+                "Planned to be sold to my clients if there are any as a part of freelancing.",
                 "Is a software under my professional branding, namely <i>MartinLabs Systems.</i>"
             ],
             "skills": [
@@ -164,14 +164,17 @@
                 }
             ],
             "description": [
+                "Was shelved to prioritize school projects.",
                 "<b>Neural Network Library for C++ / C# / Python</b>",
                 "Dynamic Link Library",
                 "Was built on C++, then C#, and then Python",
                 "Consisted of my own implementation of neural networks.",
+                "Consisted of Convolutional Neural Network layers such as BatchNormalizationLayer, ConvolutionLayer, DetectorLayer, FlatteningLayer, InputLayer, MaxPoolLayer, ReLULayer, SoftmaxLayer, and TensorLayer",
+                "Also consisted of SSD-MobileNetv2 layers such as BottleneckLayer, DepthWiseConvolutionalLayer, PointwiseConvolutionalLayer, and DetectionLayer",
                 "Was made to learn how neural networks work and was also assisted by AI while learning. However, the AI tools had constantly brought me towards incorrect path of learning on how to build an image recognition software.",
                 "Was made to somehow build an AI system for CCTVs with object detection, which never happened due to the highly theoretical nature of my learning path.",
                 "Relied on various academic papers and books such as <i>C++ Neural Networks and Fuzzy Logic</i>, <i>Fuzzy Logic and Neural Networks</i>, <i>Modern Algorithms for Image Processing</i>, and many more but none of them helped me build an AI system practically since all of them are too theoretical or too focused on mathematical or scientific computations. All of these books were suggested by ChatGPT.",
-                "It was abandoned due to several school projects and a thesis project, but I plan to work on it again under a different project and under a different learning path."
+                "It was abandoned due to several school projects and a thesis project, but I plan to learn AI Engineering again but in a more practical manner such as implementing AI features to an existing but older or shelved project (e.g. Notes app but with AI summary features)."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -260,8 +263,11 @@
                 "<b>Extension Library for C++</b>",
                 "Dynamic Link Library",
                 "Was built on C++.",
-                "Consists of my own implementation of data structures, algorithms, among others.",
-                "It was made in order to improve my knowledge in DSA, to excel within my computer science program.",
+                "Consists of my own implementation of data structures, algorithms, and some encryption algorithms.",
+                "Data structures includes: Array, LinkedList, Trees, Heap, Graph",
+                "Algorithms includes: FractionalKnapsack, BinarySearch, ExponentialSearch, FibonacciSearch, InterpolationSearch, JumpSearch, LinearSearch, TernarySearch, TwoPointersSearch, KnuthShuffle, BogoSort, BubbleSort, InsertionSort, MergeSort, QuickSort, and SelectionSort",
+                "Encryption includes (my personal favorite): TEA, Speck64, and LEA",
+                "It was made in order to improve my knowledge in DSA and to excel within my computer science program.",
                 "Learned from basic data structures and algorithms up to the re-implementation of Graphs and Topological Sort.",
                 "Was shelved in favor of various school projects."
             ],
@@ -893,13 +899,6 @@
             "note": [
                 "<b>The code is closed-source and it is not open for code request.</b>"
             ],
-            "button": [
-                {
-                    "content": "Learn more about R.A. 10173",
-                    "action": "href=https://privacy.gov.ph/data-privacy-act/",
-                    "target": "_blank"
-                }
-            ],
             "hidden": false
         },
         {
@@ -995,13 +994,6 @@
             "note": [
                 "<b>The code is closed-source but it is open for code request.</b>"
             ],
-            "button": [
-                {
-                    "content": "Request Code",
-                    "action": "href=mailto:charlesmartinpascual@gmail.com",
-                    "target": "self"
-                }
-            ],
             "hidden": false
             
         },
@@ -1088,18 +1080,6 @@
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "1a47dba7-8c80-441d-993e-684b4bd261a3"}
-            ],
-            "button": [
-                {
-                    "content": "Learn more about R.A. 10173",
-                    "action": "href=https://privacy.gov.ph/data-privacy-act/",
-                    "target": "_blank"
-                },
-                {
-                    "content": "Request Code",
-                    "action": "mailto:cpascual185@gmail.com",
-                    "target": "self"
-                }
             ]
             
         },
