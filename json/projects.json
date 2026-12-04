@@ -458,14 +458,6 @@
                 {
                     "src": "res/img/portfolio/img2.png",
                     "alt": "2026 variant (mobile layout)"
-                },
-                {
-                    "src": "res/img/portfolio/img3.png",
-                    "alt": "2024 variant"
-                },
-                {
-                    "src": "res/img/portfolio/img4.png",
-                    "alt": "2023 variant"
                 }
             ],
             "description": [
@@ -684,7 +676,7 @@
                 {"id": "add47c53-b847-4b61-b775-dce64d73147f"},
                 {"id": "426260e5-ac8b-4cd1-ad29-b29a7e094eaa"}
             ],
-            "hidden": false
+            "hidden": true
         },
         {
             "id": "824fb2cc-1801-43ab-b94c-5bb5681eda8f",
@@ -730,7 +722,7 @@
                     "target": "_blank"
                 }
             ],
-            "hidden": false
+            "hidden": true
         },
         {
             "id": "cc5baaf0-e089-458c-b5c5-181eea1a30e5",
@@ -802,7 +794,7 @@
             "note": [
                 "<b>The code is closed-source and it is soon open for code request.</b>"
             ],
-            "hidden": false
+            "hidden": true
         },
         {
             "id": "6c8e837d-7622-482f-992e-5f295f3b5116",
@@ -940,7 +932,7 @@
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "3956849c-91a0-40ae-af2b-aba97da766ed"}
             ],
-            "hidden": false
+            "hidden": true
             
         },
         {
@@ -969,7 +961,7 @@
             "note": [
                 "<b>The code is closed-source and it is not open for code request.</b>"
             ],
-            "hidden": false
+            "hidden": true
         },
         {
             "id": "6f745a19-78a8-41d6-b6a4-b3e36b05dfb3",
@@ -1070,7 +1062,8 @@
             ],
             "note": [
                 "<b>The code is closed-source and it is soon open for code request.</b>"
-            ]
+            ],
+            "hidden": true
         },
         {
             "id": "13b9816b-307c-4237-a487-4efaf1d597c2",
