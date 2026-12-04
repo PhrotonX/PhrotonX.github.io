@@ -830,9 +830,6 @@
                 {"id": "8c9624b1-ac3d-405c-b646-c96f812e07e2"},
                 {"id": "d40632f0-6546-418d-816c-b6c67a0c013c"}
             ],
-            "note": [
-                "<b>The code is closed-source and it is soon open for code request.</b>"
-            ],
             "hidden": true
         },
         {
@@ -855,13 +852,6 @@
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"}
-            ],
-            "button": [
-                {
-                    "content": "Request Code",
-                    "action": "href=mailto:charlesmartinpascual@gmail.com",
-                    "target": "self"
-                }
             ],
             "hidden": true
         },
@@ -948,7 +938,7 @@
             "image": "../res/img/Coding Clipart.png",
             "description": [
                 "Library for C++",
-                "Derived from the same technologies as Militia SFML.",
+                "Derived from the same codebase as Militia SFML.",
                 "Was not prioritized in favor of DZ3D Engine."
             ],
             "skills": [
@@ -1051,9 +1041,6 @@
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "1a47dba7-8c80-441d-993e-684b4bd261a3"}
-            ],
-            "note": [
-                "<b>The code is closed-source and it is soon open for code request.</b>"
             ],
             "hidden": true
         },
