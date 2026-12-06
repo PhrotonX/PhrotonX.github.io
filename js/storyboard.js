@@ -92,6 +92,8 @@ async function loadStoryboardItem(itemId, jsonPath){
 
     renderStoryboardGallery(item);
 
+    renderStoryboardNotes(item);
+
     function initializeStoryboardNavigation() {
         document.querySelectorAll(".storyboard-command a").forEach(link => {
             link.addEventListener("click", event => {
@@ -105,6 +107,20 @@ async function loadStoryboardItem(itemId, jsonPath){
     }
 
     document.body.dataset.ready = "true";
+}
+
+function renderStoryboardNotes(item){
+    var notes = document.getElementById("notes-list");
+
+    if(item.notes != null){
+        for(let i = 0; i < item.notes.length; i++){
+            var noteItem = document.createElement("li");
+
+            noteItem.innerHTML = item.notes[i];
+
+            notes.appendChild(noteItem);
+        }
+    }
 }
 
 function renderStoryboardGallery(item) {

@@ -71,12 +71,14 @@
             "description": [
                 "Prototype Thesis Project",
                 "Thesis: Tax-IT: Development of a Web-Based Bookkeeping and Automated Tax Computation System for MSMEs with Blockchain Integration",
-                "Was the Lead Developer and was responsible for building the back-end of the web application.",
-                "Was <u>not</u> responsible for the front-end or the UI",
                 "Developed a system that uses ASP.NET 10, C#, an Ethereum Network called Sepolia Testnet, and Solidity Programming Language.",
-                "Responsible for developing the back-end components of the system.",
                 "Designed for Sole Proprietorship MSMEs in Pampanga, Philippines",
                 "Implemented blockchain-based verification of journal integrity using cryptographic hashes."
+            ],
+            "notes": [
+                "Was the Lead Developer and was responsible for building the back-end of the web application.",
+                "Was <u>not</u> responsible for the front-end or the UI",
+                "Responsible for developing the back-end components of the system."
             ],
             "skills": [
                 {"id": "16be2a87-4597-4aac-ad56-9c47b33d0fc8"},
@@ -170,11 +172,7 @@
                 "Was built on C++, then C#, and then Python",
                 "Consisted of my own implementation of neural networks.",
                 "Consisted of Convolutional Neural Network layers such as BatchNormalizationLayer, ConvolutionLayer, DetectorLayer, FlatteningLayer, InputLayer, MaxPoolLayer, ReLULayer, SoftmaxLayer, and TensorLayer",
-                "Also consisted of SSD-MobileNetv2 layers such as BottleneckLayer, DepthWiseConvolutionalLayer, PointwiseConvolutionalLayer, and DetectionLayer",
-                "Was made to learn how neural networks work and was also assisted by AI while learning. However, the AI tools had constantly brought me towards incorrect path of learning on how to build an image recognition software.",
-                "Was made to somehow build an AI system for CCTVs with object detection, which never happened due to the highly theoretical nature of my learning path.",
-                "Relied on various academic papers and books such as <i>C++ Neural Networks and Fuzzy Logic</i>, <i>Fuzzy Logic and Neural Networks</i>, <i>Modern Algorithms for Image Processing</i>, and many more but none of them helped me build an AI system practically since all of them are too theoretical or too focused on mathematical or scientific computations. All of these books were suggested by ChatGPT.",
-                "It was abandoned due to several school projects and a thesis project, but I plan to learn AI Engineering again but in a more practical manner such as implementing AI features to an existing but older or shelved project (e.g. Notes app but with AI summary features)."
+                "Also consisted of SSD-MobileNetv2 layers such as BottleneckLayer, DepthWiseConvolutionalLayer, PointwiseConvolutionalLayer, and DetectionLayer"
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -183,7 +181,12 @@
                 {"id": "d40632f0-6546-418d-816c-b6c67a0c013c"},
                 {"id": "a1d7e647-89d7-432b-ab48-eae961c38a3e"}
             ],
-            "hidden": false
+            "hidden": false,
+            "notes": [
+                "Was made to learn how neural networks work and was also assisted by AI while learning.",
+                "Relied on various academic papers and books such as <i>C++ Neural Networks and Fuzzy Logic</i>, <i>Fuzzy Logic and Neural Networks</i>, <i>Modern Algorithms for Image Processing</i>, and many more.",
+                "It was abandoned due to several school projects and a thesis project, but I plan to learn it again through AI Engineering instead of ML Engineering such as implementing AI features to an existing but older or shelved project (e.g. Notes app but with AI summary features)."
+            ]
         },
         {
             "id": "23db2c0b-89b3-4236-be08-3de229cdf991",
@@ -266,7 +269,9 @@
                 "Consists of my own implementation of data structures, algorithms, and some encryption algorithms.",
                 "Data structures includes: Array, LinkedList, Trees, Heap, Graph",
                 "Algorithms includes: FractionalKnapsack, BinarySearch, ExponentialSearch, FibonacciSearch, InterpolationSearch, JumpSearch, LinearSearch, TernarySearch, TwoPointersSearch, KnuthShuffle, BogoSort, BubbleSort, InsertionSort, MergeSort, QuickSort, and SelectionSort",
-                "Encryption includes (my personal favorite): TEA, Speck64, and LEA",
+                "Encryption includes: TEA, Speck64, and LEA"
+            ],
+            "notes": [  
                 "It was made in order to improve my knowledge in DSA and to excel within my computer science program.",
                 "Learned from basic data structures and algorithms up to the re-implementation of Graphs and Topological Sort.",
                 "Was shelved in favor of various school projects."
@@ -294,8 +299,11 @@
             ],
             "description": [
                 "Was built on C# and .NET Framework",
-                "Was shelved in favor of various school projects and my thesis project.",
-                "Was intended to be a CCTV software with AI features based on my NNlib* libraries, but it never came into fruition."
+                "Had the ability to connect to a CCTV with ONVIF support.",
+                "Was shelved in favor of various school projects and my thesis project."
+            ],
+            "notes": [  
+                "Was intended to be a CCTV software with AI features based on my NNlib* libraries."
             ],
             "hidden": false
         },
@@ -420,8 +428,11 @@
             ],
             "description": [
                 "Was built on Android SDK with Java and partly Kotlin",
-                "Supports basic CRUD operation",
-                "Was made to learn how to develop Android apps and gain experience in mobile app development."
+                "Supports basic CRUD operation"
+            ],
+            "notes": [
+                "Was made to learn how to develop Android apps and gain experience in mobile app development.",
+                "<b>Shelved: </b>Needed more priority on school projects."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -518,6 +529,9 @@
                 "School requirement for 2nd-Year BS in Computer Science Students at Don Honorio Ventura State University, S.Y. 2024-2025.",
                 "Built on an obscure technology called B4A and written in B4X, a programming language that is similar to Visual Basic.",
                 "Also built or collaborated along with 3 other developers and 1 quality assurance (or my classmates) with the use of GitHub."
+            ],
+            "notes": [
+                "The programming language which was B4X was a part of Pampanga State University curriculum of A.Y. 2024-2025."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -629,7 +643,7 @@
             "description": [
                 "School requirement for ICT-11 Students at Next Generation Technological College, S.Y. 2021-2022.",
                 "Built on HTML, CSS, PHP, JavaScript, XML, and SQL.",
-                "Last updated: April 2022"
+                "Mimics an online shopping website."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -640,9 +654,6 @@
                 {"id": "426260e5-ac8b-4cd1-ad29-b29a7e094eaa"},
                 {"id": "72fc72cc-241f-4754-bbd1-97fd0e0852c1"},
                 {"id": "e62f80cf-0d4a-497e-b88e-f0cb9fb3735f"}
-            ],
-            "note": [
-                "<b>The code is closed-source and it is not open for code request.</b>"
             ],
             "button": [
                 {
@@ -750,11 +761,8 @@
                 }
             ],
             "description": [
-                "<strong>Shelved: </strong>Needed more priority on school projects.",
                 "Static Library",
-                "Uses C++20 with OpenGL, GLFW, GLAD, and GLM.",
-                "Was made to learn OpenGL.",
-                "Relied on a booked called <i>Learn OpenGL - Graphics Programming</i> by Joey de Vries"
+                "Uses C++20 with OpenGL, GLFW, GLAD, and GLM."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -762,8 +770,10 @@
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "d40632f0-6546-418d-816c-b6c67a0c013c"}
             ],
-            "note": [
-                "<b>The code is open-source and it is soon open for code request.</b>"
+            "notes": [
+                "Was made to learn OpenGL.",
+                "Relied on a book called <i>Learn OpenGL - Graphics Programming</i> by Joey de Vries",
+                "<b>Shelved: </b>Needed more priority on school projects."
             ],
             "hidden": false
         },
@@ -840,7 +850,7 @@
                 {
                     "year": 2025,
                     "month": 1,
-                    "progress": "(Present)"
+                    "progress": "(Shelved)"
                 }
             ],
             "image": "../res/img/Coding Clipart.png",
@@ -854,6 +864,52 @@
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"}
             ],
             "hidden": true
+        },
+        {
+            "id": "5dca0aba-5d81-4f81-acf3-d04d1c630160",
+            "category": "Command Line Interface",
+            "title": "Planner (CLI) (School Project)",
+            "date": [
+                {
+                    "year": 2024,
+                    "month": 12,
+                    "day": 4,
+                    "progress": "December 18, 2024"
+                }
+            ],
+            "image": "../res/img/Coding Clipart.png",
+            "description": [
+                "School project for Data Structures",
+                "A CLI-based calendar app with the ability to add, edit, remove, and view events.",
+                "Uses data structures such as vector for the calendar itself and queue for the tasks."
+            ],
+            "notes": [
+                "Imy first group project that had collaboration with other group members through GitHub."
+            ],
+            "images": [
+                {
+                    "src": "res/img/plannerCli/image1.png",
+                    "alt": "Calendar Page"
+                },
+                {
+                    "src": "res/img/plannerCli/image2.png",
+                    "alt": "Task List Page"
+                },
+                {
+                    "src": "res/img/plannerCli/image3.png",
+                    "alt": "Task View Page"
+                },
+                {
+                    "src": "res/img/plannerCli/image4.png",
+                    "alt": "Main Menu"
+                }
+            ],
+            "skills": [
+                {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
+                {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
+                {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"}
+            ],
+            "hidden": false
         },
         {
             "id": "ef33c67a-010f-41a2-9bf0-4ead5a31c93e",
@@ -875,10 +931,7 @@
                 }
             ],
             "description": [
-                "<strong>Shelved: </strong>Needed more priority on school projects.",
-                "Took almost 4 years trying to develop this application but it needed a rewrite. However, this led into learning from several mistakes and allowed the developer from writing a more maintainable code for different applications.",
-                "Built with C++ &amp; SFML",
-                "Was made to enhance my computer programming skills in general before getting into college."
+                "Built with C++ &amp; SFML"
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -886,8 +939,10 @@
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "c2086a12-04d5-45f1-a8f5-5da4aa1a083f"}
             ],
-            "note": [
-                "<b>The code is closed-source and it is not open for code request.</b>"
+            "notes": [
+                "<b>Shelved: </b>Needed more priority on school projects.",
+                "Took almost 4 years trying to develop this application but it needed a rewrite. However, this led into learning from several mistakes and allowed the developer from writing a more maintainable code for different applications.",
+                "Was made to enhance my computer programming skills in general before getting into college."
             ],
             "hidden": false
         },
@@ -972,8 +1027,7 @@
                 }
             ],
             "description": [
-                "This app strives to solve the eight queens problem by guessing the (or thinking of an) algorithm without using AI.",
-                "Was shelved to prioritize school projects."
+                "This app strives to solve the eight queens problem by guessing the (or thinking of an) algorithm without using AI."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
@@ -981,8 +1035,8 @@
                 {"id": "c2086a12-04d5-45f1-a8f5-5da4aa1a083f"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"}
             ],
-            "note": [
-                "<b>The code is closed-source but it is open for code request.</b>"
+            "notes": [
+                "Was shelved to prioritize school projects."
             ],
             "hidden": false
             
@@ -1058,7 +1112,8 @@
             ],
             "image": "../res/img/projects/Coding Clipart.png",
             "description": [
-                "Was one of my first projects when I was young.",
+                "Was one of my first projects when I was younger.",
+                "Had various game types: Shooting, Classic, and Minimal",
                 "CLI Application",
                 "Built with C++"
             ],
@@ -1067,8 +1122,29 @@
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "1a47dba7-8c80-441d-993e-684b4bd261a3"}
+            ],
+            "images": [
+                {
+                    "src": "res/img/tankgame/image1.png",
+                    "alt": "Shooting Mode"
+                },
+                {
+                    "src": "res/img/tankgame/image2.png",
+                    "alt": "Shooting Mode Game Over Screen"
+                },
+                {
+                    "src": "res/img/tankgame/image3.png",
+                    "alt": "Classic Mode"
+                },
+                {
+                    "src": "res/img/tankgame/image4.png",
+                    "alt": "Gams Selection Screen"
+                },
+                {
+                    "src": "res/img/tankgame/image5.png",
+                    "alt": "Statistics Mode"
+                }
             ]
-            
         },
         {
             "id": "70af4b25-716b-4b05-a4e2-e284a960cf3b",
@@ -1085,13 +1161,22 @@
             "image": "../res/img/Coding Clipart.png",
             "description": [
                 "Is built on C++",
-                "Was one of my first projects when I was young."
+                "A simple char-based painting that relies on cin input.",
+                "Was one of my first projects when I was younger."
             ],
             "skills": [
                 {"id": "edd3184c-c3c2-4d58-b74f-a605af3aec81"},
                 {"id": "46e0cf31-7459-48b0-ada6-8481af1a15ea"},
                 {"id": "c458f518-62aa-4b6d-83a5-2b04e12426bd"},
                 {"id": "1a47dba7-8c80-441d-993e-684b4bd261a3"}
+            ],
+            "images": [
+                {
+                    "src": "res/img/asciipaint/image1.png"
+                },
+                {
+                    "src": "res/img/asciipaint/image2.png"
+                }
             ],
             "hidden": false
         }
