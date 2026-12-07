@@ -1,3 +1,5 @@
+import { getProficiencyName } from "./proficiency.js";
+
 const catalogRoot = document.querySelector("[data-catalog]");
 const catalogGrid = document.getElementById("catalog-grid");
 const sortButtons = document.querySelectorAll("[data-sort]");
@@ -104,7 +106,7 @@ function groupItems(sortMode) {
     if (sortMode === "proficiency") {
         const proficiencies = new Map();
         [...items]
-            .sort((b, a) => itemProficiency(a).localeCompare(itemProficiency(b)) || itemDate(b) - itemDate(a))
+            .sort((a, b) => Number(b.proficiency || 0) - Number(a.proficiency || 0) || itemDate(b) - itemDate(a))
             .forEach(item => {
                 const proficiency = itemProficiency(item);
                 if (!proficiencies.has(proficiency)) {
@@ -142,7 +144,7 @@ function itemCategory(item) {
 }
 
 function itemProficiency(item) {
-    return item.proficiency || "0 - Not Measured";
+    return getProficiencyName(item.proficiency || 0);
 }
 
 function createCatalogTile(item) {

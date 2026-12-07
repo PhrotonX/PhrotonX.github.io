@@ -15,7 +15,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "6",
+            "proficiency": "8",
             "description": [
                 "Used to develop apps built around .NET technology.",
                 "My mainstream programming language"
@@ -80,7 +80,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "6",
+            "proficiency": "7",
             "description": [
                 "<b>Note:</b> Is proficient in HTML, but not skilled in making attractive front-end designs."
             ],
@@ -101,7 +101,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "3",
+            "proficiency": "4",
             "description": [
                 "Used to develop functionalities in various websites.",
                 "Is not my mainstream programming language."
@@ -259,7 +259,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "5",
+            "proficiency": "6",
             "description": [
                 "Used to make application UI for a system that is based on .NET technologies including .NET MAUI, UWP, and WPF."
             ],
@@ -322,7 +322,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "6",
+            "proficiency": "7",
             "description": [
                 "Used for application data."
             ],
@@ -343,7 +343,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "5",
+            "proficiency": "6",
             "description": [
                 "Used for application data",
                 "Used to make user interfaces for Android applications with Android SDK."
@@ -365,7 +365,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "6",
+            "proficiency": "7",
             "description": [
                 "Used on making system documentation."
             ],
@@ -386,7 +386,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "5",
+            "proficiency": "6",
             "description": [
                 "Used on making web applications with .NET technology"
             ],
@@ -407,7 +407,7 @@
                     "progress": "May 2026"
                 }
             ],
-            "proficiency": "3",
+            "proficiency": "5",
             "description": [
                 "Used on making cross-platform applications."
             ],
@@ -554,7 +554,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "5",
+            "proficiency": "6",
             "description": [
                 "Used to make software with C++, C#, and .NET",
                 "Versions used: 2019, 2022, 2026"
@@ -581,7 +581,7 @@
                     "progress": "Present"
                 }
             ],
-            "proficiency": "5",
+            "proficiency": "6",
             "images": [
                 {
                     "src": "res/visual_studio_code.png",
@@ -882,6 +882,66 @@
             "proficiency": "1",
             "description": [
                 "Used to make system module do not depend on each other and make each module optional."
+            ],
+            "hidden": false
+        },
+        {
+            "id": "571fe7e9-57dc-4c06-8f1d-d343014904ca",
+            "category": "Soft Skill",
+            "type": "Soft Skill",
+            "title": "Problem Solving - Soft Skill",
+            "date": [
+                {
+                    "year": 2021,
+                    "month": 1,
+                    "day": 1,
+                    "item": "01",
+                    "progress": "Present"
+                }
+            ],
+            "proficiency": "0",
+            "description": [
+
+            ],
+            "hidden": false
+        },
+        {
+            "id": "d8507b89-cd75-4c3a-aac1-3899121d1a3f",
+            "category": "Soft Skill",
+            "type": "Soft Skill",
+            "title": "Time Management - Soft Skill",
+            "date": [
+                {
+                    "year": 2015,
+                    "month": 6,
+                    "day": 1,
+                    "item": "01",
+                    "progress": "Present"
+                }
+            ],
+            "proficiency": "0",
+            "description": [
+
+            ],
+            "hidden": false
+        },
+        {
+            "id": "e1397e70-661c-466c-9660-07f3e5d05957",
+            "category": "Soft Skill",
+            "type": "Soft Skill",
+            "title": "Mentorship - Soft Skill",
+            "date": [
+                {
+                    "year": 2024,
+                    "month": 6,
+                    "day": 1,
+                    "item": "01",
+                    "progress": "Present"
+                }
+            ],
+            "proficiency": "0",
+            "description": [
+
             ],
             "hidden": false
         }
