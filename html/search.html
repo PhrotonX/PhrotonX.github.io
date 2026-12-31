@@ -6,38 +6,47 @@
         <title>Search - Charles Martin's Portfolio</title>
         <link rel="stylesheet" href="../css/style.css">
         <link rel="stylesheet" href="../css/app.css">
+        <link rel="stylesheet" href="../css/search.css">
         <link rel="stylesheet" href="https://cdn.metroui.org.ua/4.5.12/icons.css">
-        <script src="../js/jsonutils.js" type="text/javascript"></script>
-        <script src="../js/search.js" type="text/javascript" defer></script>
+        <script src="../js/search.js" defer></script>
     </head>
     <body class="search-app">
         <header>
-            <h1>Search</h1>
-            <!-- <div class="search-wrapper">
-                <form >
-
-                </form>
-                
-                
-                <input type="text" name="query">
-
-            </div> -->
-
-            <div id="search-container">
-                <div class="search-wrapper">
-                    <input type="text" id="search-field" placeholder="Type your search here..." autofocus>
-                    
+            <div class="header-wrapper">
+                <div class="header-left">
+                    <h1>Search</h1>
                 </div>
-                <div id="results-container">
-
+                <div class="header-right">
+                    <a href="../index.html" class="home-button button-circle button-icon" aria-label="Start screen">
+                        <span class="mif-home mif-2x"></span>
+                    </a>
                 </div>
-
             </div>
-
-            <script>
-                
-            </script>
+            <p class="search-kicker">PORTFOLIO / SEARCH</p>
         </header>
+        <main>
+            <section class="search-content" aria-label="Search portfolio content">
+                <form class="search-form" role="search">
+                    <label class="visually-hidden" for="search-field">Search the portfolio</label>
+                    <span class="mif-search search-icon" aria-hidden="true"></span>
+                    <input
+                        type="search"
+                        id="search-field"
+                        placeholder="Search projects, skills, certificates…"
+                        autocomplete="off"
+                        autofocus
+                    >
+                    <button id="search-clear" type="button" aria-label="Clear search" hidden>
+                        <span class="mif-cross-light" aria-hidden="true"></span>
+                    </button>
+                </form>
+                <p id="search-status" class="search-status" role="status" aria-live="polite">
+                    Loading searchable content…
+                </p>
+                <div id="results-container" class="search-results"></div>
+            </section>
+        </main>
+        <footer></footer>
         <nav class="mobile-navigation" aria-label="Mobile navigation">
             <a href="#" class="mobile-back" aria-label="Back"><span class="mif-arrow-left mif-2x"></span></a>
             <a href="../index.html" class="mobile-home" aria-label="Start screen"><span class="mif-home mif-2x"></span></a>

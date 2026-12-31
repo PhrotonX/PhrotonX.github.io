@@ -1,0 +1,228 @@
+.search-app {
+    margin: 0;
+}
+
+.search-app > header {
+    padding-top: clamp(32px, 6vh, 68px);
+    padding-bottom: 12px;
+}
+
+.search-app .search-kicker {
+    margin: 0;
+    color: #087db3;
+    font-size: 12px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+.search-app > main {
+    height: 0;
+    padding-top: 8px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+    scrollbar-width: thin;
+    scrollbar-color: #777 #292929;
+}
+
+.search-app > main::-webkit-scrollbar {
+    width: 10px;
+}
+
+.search-app > main::-webkit-scrollbar-thumb {
+    background: #777;
+}
+
+.search-content {
+    width: min(100%, 1120px);
+    padding-bottom: 32px;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    min-height: 54px;
+    border-bottom: 2px solid #777;
+    background: #363636;
+}
+
+.search-form:focus-within {
+    border-color: #087db3;
+}
+
+.search-icon {
+    flex: 0 0 auto;
+    margin: 0 14px 0 18px;
+    color: #9e9e9e;
+    font-size: 20px;
+}
+
+.search-form input {
+    flex: 1 1 auto;
+    width: 0;
+    min-width: 0;
+    min-height: 50px;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    background: transparent;
+    font: inherit;
+    font-size: 18px;
+}
+
+.search-form input::placeholder {
+    color: #aaa;
+}
+
+.search-form input::-webkit-search-cancel-button {
+    display: none;
+}
+
+.search-form button {
+    display: grid;
+    flex: 0 0 48px;
+    height: 50px;
+    place-items: center;
+    border: 0;
+    color: #fff;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.search-form button:hover,
+.search-form button:focus-visible {
+    background: #087db3;
+}
+
+.search-form button[hidden] {
+    display: none;
+}
+
+.search-status {
+    min-height: 22px;
+    margin: 16px 0 22px;
+    color: #c8c8c8;
+    font-size: 14px;
+}
+
+.search-status.is-error {
+    color: #ffb4a9;
+}
+
+.search-results {
+    display: grid;
+    gap: 30px;
+}
+
+.search-results-group h2 {
+    margin: 0 0 12px;
+    color: #ddd;
+    font-size: 21px;
+    font-weight: 300;
+}
+
+.search-results-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: 8px;
+}
+
+.search-result {
+    display: block;
+    min-width: 0;
+    padding: 16px 18px;
+    border-left: 4px solid #087db3;
+    color: #fff;
+    background: #353535;
+    text-decoration: none;
+    transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.search-result:hover,
+.search-result:focus-visible {
+    border-color: #25a8e0;
+    background: #414141;
+    outline: none;
+}
+
+.search-result-category {
+    display: block;
+    margin-bottom: 7px;
+    color: #77c8ed;
+    font-size: 12px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.search-result h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.search-result-summary {
+    display: -webkit-box;
+    margin: 8px 0 0;
+    overflow: hidden;
+    color: #c8c8c8;
+    font-size: 14px;
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+@media (max-width: 700px) {
+    .search-app > header {
+        padding: 24px 18px 12px;
+        background: #000;
+    }
+
+    .search-app .search-kicker {
+        margin-top: 4px;
+    }
+
+    .search-app > main {
+        padding: 8px 18px 78px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        scroll-snap-type: none;
+        touch-action: pan-y;
+        scrollbar-color: #777 #111;
+    }
+
+    .search-form {
+        min-height: 50px;
+    }
+
+    .search-icon {
+        margin-left: 12px;
+    }
+
+    .search-form input {
+        font-size: 16px;
+    }
+
+    .search-results-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .search-result {
+        transition: none;
+    }
+}
