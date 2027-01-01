@@ -33,7 +33,7 @@
         }
 
         const target = event.target instanceof Element
-            ? event.target.closest("main, [id='gallery-carousel']")
+            ? event.target.closest(".roadmap-viewport, main, [id='gallery-carousel']")
             : null;
         const main = document.querySelector("main");
         const scroller = target && horizontalScroller(target)
